@@ -1,0 +1,26 @@
+body {
+  font-family: sans-serif;
+  /* schone, niet-schreef tekst overal */
+}
+
+table {
+  border-collapse: collapse;
+  /* voeg de dubbele celranden samen tot één lijn */
+}
+
+td,
+th {
+  border: 1px solid #888;
+  /* een dunne grijze lijn om elke cel */
+  padding: 10px;
+  /* ruimte tussen de celtekst en de rand */
+}
+
+th {
+  text-align: left;
+}
+
+.price {
+  text-align: right;
+  /* bedragen lijnen rechts uit */
+}
